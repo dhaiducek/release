@@ -8,7 +8,7 @@ postsubmits:
     decorate: true
     decoration_config:
       sparse_checkout_files:
-      - ./build/Dockerfile
+      - ./build/Dockerfile.rhtap
       - .ci-operator.yaml
     labels:
       ci-operator.openshift.io/is-promotion: "true"
@@ -70,7 +70,7 @@ postsubmits:
     decorate: true
     decoration_config:
       sparse_checkout_files:
-      - ./build/Dockerfile
+      - ./build/Dockerfile.rhtap
       - .ci-operator.yaml
     labels:
       ci.openshift.io/generator: prowgen

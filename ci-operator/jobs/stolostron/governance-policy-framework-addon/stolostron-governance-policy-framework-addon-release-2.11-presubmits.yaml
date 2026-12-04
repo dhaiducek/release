@@ -11,7 +11,7 @@ presubmits:
     decoration_config:
       sparse_checkout_files:
       - .ci-operator.yaml
-      - build/Dockerfile
+      - build/Dockerfile.rhtap
     labels:
       ci.openshift.io/generator: prowgen
       pj-rehearse.openshift.io/can-be-rehearsed: "true"

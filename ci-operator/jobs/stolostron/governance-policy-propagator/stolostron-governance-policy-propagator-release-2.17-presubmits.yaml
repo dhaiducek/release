@@ -11,7 +11,7 @@ presubmits:
     decoration_config:
       sparse_checkout_files:
       - .ci-operator.yaml
-      - build/Dockerfile
+      - build/Dockerfile.rhtap
     labels:
       capability/arm64: arm64
       ci.openshift.io/generator: prowgen

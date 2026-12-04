@@ -8,7 +8,7 @@ postsubmits:
     decorate: true
     decoration_config:
       sparse_checkout_files:
-      - ./build/Dockerfile
+      - ./build/Dockerfile.rhtap
       - .ci-operator.yaml
     labels:
       capability/arm64: arm64
@@ -71,7 +71,7 @@ postsubmits:
     decorate: true
     decoration_config:
       sparse_checkout_files:
-      - ./build/Dockerfile
+      - ./build/Dockerfile.rhtap
       - .ci-operator.yaml
     labels:
       capability/arm64: arm64
